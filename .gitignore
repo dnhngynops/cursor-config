@@ -1,0 +1,8 @@
+# Local overrides (optional - create .env or local.json for machine-specific tweaks)
+.env
+*.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
